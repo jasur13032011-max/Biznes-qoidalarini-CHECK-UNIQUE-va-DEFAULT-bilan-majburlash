@@ -1,0 +1,1 @@
+# Biznes-qoidalarini-CHECK-UNIQUE-va-DEFAULT-bilan-majburlash
